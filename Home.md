@@ -1,6 +1,6 @@
 # Welcome to the Sophomore-Spring-FOR-100-01-Digital-Forensics wiki!
 
-# [Weeks]()
+# [Weeks](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/1Weeks)
 
 ###
 
