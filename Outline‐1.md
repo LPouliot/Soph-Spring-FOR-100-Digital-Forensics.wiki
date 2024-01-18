@@ -1,0 +1,14 @@
+# Module 1 Outline: Types of Crime
+
+## Week One Outline
+* Introductions
+* Syllabus Overview
+* Canvas / Class Resource Overview
+* Lecture Material
+* Watch and discuss video
+
+## Homework
+* Reading ([Chapter 1Links to an external site.](https://cobalt.champlain.edu/login?url=http://proquest.safaribooksonline.com.cobalt.champlain.edu/book/networking/forensic-analysis/9780132853774/1dot-the-anatomy-of-a-digital-investigation/ch01_html?uicode=champlain) "Digital Archaeology: The Art and Science of Digital Forensics")
+* Week 1 Discussion
+* Week 1 Homework
+* Quiz Next Week on Reading
