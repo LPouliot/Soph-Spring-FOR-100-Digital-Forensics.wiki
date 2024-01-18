@@ -1,11 +1,11 @@
 ## Week 1: Introduction
 
-> [Class Notes]()
+> [Lecture Material]()
 >
-> [Week Notes]()
+> [Videos]()
 >
-> [Lab 01]()
+> [Module]()
 >
-> [Homework]()
+> [Readings]()
 
 ***
