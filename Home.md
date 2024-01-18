@@ -15,3 +15,5 @@
 ***
 
 ### [E-Book](https://learning-oreilly-com.cobalt.champlain.edu/library/view/digital-archaeology-the/9780132853774/)
+
+### [Class Notes](https://docs.google.com/document/d/1uoDnXA5HbhzvdgFAA2BhoGb9LuvEnm1apATYCQswWj0/edit#heading=h.1jac3r6uzia9)
