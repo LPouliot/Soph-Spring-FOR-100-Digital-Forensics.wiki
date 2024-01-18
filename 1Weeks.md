@@ -7,10 +7,10 @@ Download Zotero
 >
 > [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Outline%E2%80%901)
 >
-> [Lecture Material]()
+> [Lectures]()
 >
 > [Module-01]()
 >
-> [Readings]()
+> [Readings](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Reading%E2%80%901)
 
 ***
