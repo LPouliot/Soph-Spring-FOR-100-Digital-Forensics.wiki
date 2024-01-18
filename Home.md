@@ -14,4 +14,4 @@
 
 ***
 
-### [E-Book]([https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/~/9780132853774/?ar&orpq&email=^u](https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/~/9780132853774/?ar&orpq&email=%5Eu))
+### [E-Book](https://learning-oreilly-com.cobalt.champlain.edu/library/view/digital-archaeology-the/9780132853774/)
