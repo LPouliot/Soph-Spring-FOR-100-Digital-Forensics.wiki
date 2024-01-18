@@ -9,9 +9,7 @@ Download Zotero
 >
 > [Lecture Material]()
 >
-> [Videos]()
->
-> [Module]()
+> [Modules-01]()
 >
 > [Readings]()
 
