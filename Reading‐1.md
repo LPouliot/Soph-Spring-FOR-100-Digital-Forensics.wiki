@@ -11,6 +11,8 @@
 # Readings for Module 2
 
 ## Chapter 1
+
 ### `Digital Archaeology: The Art and Science of Digital Forensics`
+
 
 
