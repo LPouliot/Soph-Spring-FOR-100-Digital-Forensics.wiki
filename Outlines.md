@@ -28,3 +28,5 @@
 * Reading (Chapter 2 "Digital Archaeology: The Art and Science of Digital Forensics") see syllabus
 * Week 2 Homework
 * Quiz Next Week on Reading
+
+***
