@@ -1,6 +1,6 @@
 ## Week 1: Types & History of Cybercrime - Introduction
 
-> [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Outlines)
+> [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
 >
 > [Lectures](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Lecture%E2%80%9001)
 >
@@ -12,7 +12,7 @@
 
 ## Week 2: 
 
-> [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Outlines)
+> [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
 >
 > [Lectures](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Lecture%E2%80%9002)
 >
