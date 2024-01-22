@@ -12,3 +12,6 @@
 * Week 1 Discussion
 * Week 1 Homework
 * Quiz Next Week on Reading
+
+***
+
