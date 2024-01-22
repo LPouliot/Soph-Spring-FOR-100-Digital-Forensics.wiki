@@ -8,7 +8,7 @@
 
 ***
 
-# Readings for Module 2
+# Readings for Module 1
 
 ## Chapter 1
 
