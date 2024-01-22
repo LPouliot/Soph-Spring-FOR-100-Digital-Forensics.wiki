@@ -14,7 +14,7 @@
 
 > [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Outlines)
 >
-> [Lectures]()
+> [Lectures](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Lecture%E2%80%9002)
 >
 > [Module]()
 >
