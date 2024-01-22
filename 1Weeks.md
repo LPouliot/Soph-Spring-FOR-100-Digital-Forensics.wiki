@@ -10,7 +10,7 @@
 
 ***
 
-## Week 2: 
+## Week 2: Cyber Laws: Federal | State Statutes
 
 > [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
 >
