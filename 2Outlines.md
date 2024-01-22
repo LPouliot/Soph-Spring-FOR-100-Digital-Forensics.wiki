@@ -1,4 +1,4 @@
-# Module 1 Outline: Types of Crime
+# `Module 1 Outline: Types of Crime`
 
 ## Week One Outline
 
@@ -17,7 +17,7 @@
 
 ***
 
-# Module 2 Outline: Cyber Laws: Federal / State Statutes
+# `Module 2 Outline: Cyber Laws: Federal / State Statutes`
 
 ## Week Two Outline
 
