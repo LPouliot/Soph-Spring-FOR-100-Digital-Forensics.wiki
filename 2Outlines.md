@@ -17,6 +17,8 @@
 
 ***
 
+# Module 2 Outline: Cyber Laws: Federal / State Statutes
+
 ## Week Two Outline
 
 * Lecture Material
