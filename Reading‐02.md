@@ -31,6 +31,45 @@ Legal counsel should be involved in every case an agency or organization underta
 
 ## `Constitutional Implications of Forensic Investigation`
 
+When the United States was initially founded, the men who led the way to freedom realized that a formal statement of purpose was necessary to keep a fledgling nation from falling apart within a few generations. To this extent, they crafted what we now know as the Constitution of the United States. Knowing that nothing ever stays the same, they built into this document the mechanisms by which it could be modified. 
+
+These modifications are known as amendments. To date, there are 27 amendments to the Constitution. Should the American people decide that they wanted to add a twenty-eighth, they would have to do two things (U.S. Constitution, Article V):
+
+* A two-thirds majority of both houses of Congress would have to pass a proposal for the amendment.
+
+* Three-fourths of the states would have to ratify the amendment in their state legislatures.
+
+The first ten amendments are lumped together in what is popularly known as the Bill of Rights. Amendments One through Eight guarantee individual liberties, while Nine and Ten work together to assure that powers not specifically delegated under constitutional law remain with the states. The amendment that affects the DFI more than any other is the `Fourth Amendment`.
+
+
+## `The Fourth Amendment`
+
+One of the abuses that enraged colonial citizens more than any other was `the Writ of Assistance`. While this sounds benign enough, a writ of assistance was a general warrant that allowed any government agent to enter a home or business without permission and rip it apart looking for any evidence that the residents were involved in undesirable behavior.
+
+Under British rule, the government agent didn’t need to specify what crime was being investigated or what evidence was the target of the search. The writ of assistance allowed general “fishing expeditions” and was frequently used by local officials indiscriminately—often simply as a means of demonstrating who was in charge.
+
+The first paragraph of the Fourth Amendment clearly states the purpose of the document. The remaining pages clarify the intent and meaning of the amendment in very granular detail. The first paragraph says:
+
+* The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated; and no Warrants shall issue but upon probable cause, supported by Oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized. (U.S. Constitution, Fourth Amendment)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
