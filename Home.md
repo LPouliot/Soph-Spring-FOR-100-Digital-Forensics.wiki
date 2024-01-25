@@ -14,6 +14,6 @@
 
 ***
 
-### [E-Book]([https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/~/9780132853774/?ar&orpq&email=^u](https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/~/9780132853774/?ar&orpq&email=%5Eu)/)
+### [E-Book](https://cobalt.champlain.edu/login?url=https://learning.oreilly.com/library/view/~/9780132853774/?ar&orpq&email=%5Eu)/)
 
 ### [Class Notes](https://docs.google.com/document/d/1uoDnXA5HbhzvdgFAA2BhoGb9LuvEnm1apATYCQswWj0/edit#heading=h.1jac3r6uzia9)
