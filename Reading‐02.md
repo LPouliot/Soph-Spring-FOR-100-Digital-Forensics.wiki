@@ -15,7 +15,7 @@
 ***
 
 # Chapter 2 
-# `Digital Archaeology: The Art and Science of Digital Forensics`
+# Digital Archaeology: The Art and Science of Digital Forensics
 
 ## `Laws Affecting Forensic Investigations`
 
