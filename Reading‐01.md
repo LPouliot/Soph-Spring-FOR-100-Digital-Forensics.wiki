@@ -8,11 +8,10 @@
 
 ***
 
-# Readings for Module 1
+# Chapter 1
+# Digital Archaeology: The Art and Science of Digital Forensics
 
-## Chapter 1
-
-### `Digital Archaeology: The Art and Science of Digital Forensics`
+## `The Anatomy of a Digital Investigation`
 
 This chapter will deal with the structural aspects that are common to most, if not all, digital investigations
 
