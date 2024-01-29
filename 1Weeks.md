@@ -22,7 +22,7 @@
 
 ***
 
-## Week 2: Cyber Laws: Federal | State Statutes
+## Week 3:  Laws of Digital Evidence / Handling / Execution of Court Orders (Warrants, Subpoenas) 
 
 > [Outline]()
 >
