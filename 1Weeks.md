@@ -24,7 +24,7 @@
 
 ## Week 3:  Laws of Digital Evidence / Handling / Execution of Court Orders (Warrants, Subpoenas) 
 
-> [Outline]()
+> [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
 >
 > [Lectures]()
 >
