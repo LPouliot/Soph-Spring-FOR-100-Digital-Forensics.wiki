@@ -1,4 +1,4 @@
-## Research/Reference for Module 2 Homework
+# Research/Reference for Module 2 Homework
 
 [Chain of Custody Process Links to an external site.](https://www.geeksforgeeks.org/chain-of-custody-digital-forensics/)
 
@@ -10,3 +10,7 @@
 
 https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/b4ce9948-2d9c-4e0c-b9ad-cb48921f9df2
 
+***
+
+# Chapter 3
+# Digital Archaeology: The Art and Science of Digital Forensics
