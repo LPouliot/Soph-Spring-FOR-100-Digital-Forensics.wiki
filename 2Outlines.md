@@ -32,3 +32,19 @@
 * Quiz Next Week on Reading
 
 ***
+
+# `Module 3 Outline: Laws of Digital Evidence / Handling / Execution of Court Orders (Warrants, Subpoenas)`
+
+## Week Module Three Outline
+
+* Cyber law presentation (optional)
+* Laws Affecting Forensic Investigations Quiz
+* Lecture Material
+
+## Homework
+
+* Reading (Chapter 3 "Digital Archaeology: The Art and Science of Digital Forensics") check syllabus
+* Module 3 Homework
+* Quiz Next Week on Reading
+
+***
