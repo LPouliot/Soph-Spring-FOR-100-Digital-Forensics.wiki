@@ -21,3 +21,15 @@
 > [Readings](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Reading%E2%80%9002)
 
 ***
+
+## Week 2: Cyber Laws: Federal | State Statutes
+
+> [Outline]()
+>
+> [Lectures]()
+>
+> [Module|Class]()
+>
+> [Readings]()
+
+***
