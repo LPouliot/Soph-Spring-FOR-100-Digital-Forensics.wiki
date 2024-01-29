@@ -30,6 +30,6 @@
 >
 > [Module|Class]()
 >
-> [Readings]()
+> [Readings](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Reading%E2%80%9003)
 
 ***
