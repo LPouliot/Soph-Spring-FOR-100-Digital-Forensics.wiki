@@ -168,4 +168,232 @@ Rule 41 of the FRCP states that warrants are to be executed during “normal day
 
 ## `Sneak and Peek Warrants`
 
+FRCP specifies that those with an interest in a property that is the subject of a search should be notified of the government’s intent to perform said search. The Patriot Act of 2001 provided law enforcement with a new tool called the `delayed notice`. Under Title 18, Part 1, Chapter 121, § 2705, the court can order notification of a search delayed by up to 90 days. It lists the following circumstances as reasonable cause to issue such a delay:
 
+* Endangering the life or physical safety of an individual
+
+* Flight from prosecution
+
+* Destruction of or tampering with evidence
+
+* Intimidation of potential witnesses
+
+* Otherwise seriously jeopardizing an investigation or unduly delaying a trial
+
+What the rule basically says is that, under such a warrant, a government agent may surreptitiously enter the premises to be searched and conduct the search without the knowledge of the individuals under scrutiny.
+
+
+Under the conditions of a `sneak and peek warrant`, officers may not seize any material evidence. However, if the judge issuing the warrant determines that there is reasonable necessity for seizure, he or she may issue an order allowing an exception. If such an exception is issued, the officers executing the search may be permitted to surreptitiously copy documents or computer files.
+
+Section 206 of the Patriot Act modified earlier interpretations of sneak and peak by authorizing government officials to solicit third-party assistance in tracking down information about a suspect. Specifically, it empowers a warrant to authorize the search of third-party records for information even when there is no specifically identified person named as the target of the search. 
+
+This allows the investigator to attempt to track communications by unknown parties who are regularly changing their telephone numbers or taking other evasive action to avoid detection by government authorities. The growing popularity of and ease of access to cheap, prepaid throwaway telephones mounts a strong case for this statute.
+
+
+## `The Plain View Doctrine`
+
+
+Earlier in the chapter, I mentioned that one long-standing exception to the requirement for a warrant is the `plain view doctrine`. In general searches, the doctrine provides that evidence may be seized without a warrant whenever evidence of an incriminating nature is clearly evident and the officers invoking plain view are in the process of executing a legally issued warrant for a search or arrest when the evidence is found.
+
+In other words, if a police officer has a warrant to search a house for controlled substances and there is a video involving child pornography playing when they enter, the pornography can be seized. Additionally, the “plain view” evidence can be used as a probable cause for issuing a new warrant to search for child pornography.
+
+When used in reference to computer searches, plain view can get a bit more confusing. File names, techniques for hiding files, and other technological issues mean that a thorough search mandates opening—or at least examining—any file that is even remotely suspicious. 
+
+Therefore, it is not unusual that a search legally authorized by one warrant opens, for plain view, evidence of another crime not authorized by the warrant. In theory, when this happens, the investigator should immediately stop the search and wait to see if a new warrant will be issued based on evidence found.
+
+Opponents of plain view computer searches complain that lack of specific guidance regarding plain view doctrine with respect to computer searches has led to too many investigators abusing the privilege. Long after sufficient evidence has been found to support the crime under investigation, they continue to probe, “fishing” for evidence of other crimes.
+
+It is not uncommon for a judge to require investigators to submit a `search protocol` in potentially tricky situations. A search protocol is a statement that identifies the processes and procedures that the investigator will use and what precautions will be taken to limit the search to incriminating or exculpatory evidence related to the suspected crime. Any deviations from the approved protocol would have to be submitted and approved before allowed.
+
+The problem with that approach is that the investigator has no way of knowing in advance what steps will be required. If the suspect is using encryption, that will change the situation. What methods has the suspected used to hide or disguise files? What outside influences will come into play?
+
+In 2009, the U.S. Court of Appeals for the Ninth Circuit filed an en banc opinion in the case of `U.S. v. Comprehensive Drug Testing (2009)` in which it issued instructions for all judges presiding in the circuit to stop issuing warrants involving computer searches unless the government gives up its right to the plain view doctrine.
+
+If the investigator requesting the warrant refused to waive the doctrine, the judge was to do one of two things. He or she could refuse to issue the warrant—regardless of the circumstances justifying said warrant. Or the warrant could be issued with the provision that a third party separate “seizable from nonseizable data under the supervision of the court.”
+
+Needless to say, reaction to that ruling was mixed. In an article posted on the Alameda County’s District Attorney’s Office, the author (unidentified) stated:
+
+* Moreover, it demonstrates an almost paranoidal obsession with computer privacy. And it is hard to avoid the conclusion that it was driven largely by the recent embarrassing revelations concerning the contents of the home computer of the judge who wrote the opinion. In fact, while the judge was adjudicating this appeal, a panel of federal judges was investigating his use of the computer at the request of the Supreme Court. As a result, the judge was publicly rebuked for “exhibiting poor judgment.” (Office of the District Attorney, Alameda County 2009)
+
+Within three months, the Ninth Circuit decision was challenged. As of this writing the dust has not yet settled.
+
+
+## `The Warrantless Search`
+
+
+The concept of the warrantless search has been an issue of contention since the Bill of Rights first made its way into our Constitution. For well over a century, it was basically a nonissue. No warrant—no search. In 1914, the Supreme Court instituted the exclusionary rule (Weeks v. U.S. 1914), which states that any evidence collected by federal agents as a result of an illegal search cannot be used against the defendant in court. Prior to this decision, evidence collected illegally could be used as evidence, but the defendant could pursue charges against those who carried out the search.
+
+Since the 1914 decision specifically named federal agents in its decision, for many years, officers involved in a federal investigation would enlist the assistance of local law enforcement officers to “collect” evidence, which they would turn over to federal agents for use. This changed in 1961 when the court decided in Mapp v. Ohio (1961) that the exclusionary rule applied to all government agents, regardless of their level of jurisdiction.
+
+However, the courts in other decisions have maintained the government’s rights to perform searches and seizures without first obtaining a warrant under certain circumstances. Among these mitigating circumstances are:
+
+* Searches incident to arrest
+
+* Searches with consent
+
+* Special needs searches involving public employees
+
+All of these exceptions can be applied to physical searches as well as digital investigations. However, some circumstances arise in cases involving digital data that do not arise in more conventional searches.
+
+
+## `Searches Incident to Arrest`
+
+
+Arresting officers have the right to search a suspect at the scene of the arrest without first obtaining a warrant. This is allowed in order to protect the arresting officers, and any bystanders in the area, from being harmed by a weapon the arrestee might have concealed, and in order to prevent the destruction of evidence. This search is limited to the person being arrested and the immediate area over which the suspect might have reasonable and immediate control. The limitations to this exception were decided in `Chimel v. California (1969).`
+
+
+Prior to Chimel, the case that most frequently dictated warrantless search incident to arrest was Weeks. While in the 1914 case, the court did overturn a decision on the basis of evidence obtained with no warrant at all, it basically condoned the search of a suspect being legally arrested. In the landmark decision, the court wrote, “While an incidental seizure of incriminating papers, made in the execution of a legal warrant, and their use as evidence, may be justified, and a collateral issue will not be raised to ascertain the source of competent evidence” (Weeks 1914).
+
+`Terry v. Ohio (1968)` further defined the concept of warrantless searches, extending the option to situations where the suspect might not necessarily be the subject of an arrest. In this decision, the court questioned the meaning of the word “reasonable” in the Fourth Amendment restriction against unreasonable searches and seizures. The case came about when Cleveland detective Martin McFadden observed two “suspicious characters” passing the same location several times, and then pausing to engage in brief conversations.
+
+Suspecting that the two were about to commit a robbery, McFadden approached the men to question them. During the engagement, he patted one of the men down and discovered a concealed firearm. The defense for the suspects claimed that their Fourth Amendment rights were violated by an unreasonable search without a warrant.
+
+The Supreme Court, under Chief Justice Earl Warren, determined that there are certain circumstances where probable cause allows for a search to be conducted without a warrant. Four reasons were listed:
+
+* A law enforcement officer’s personal observations
+
+* Reliable hearsay
+
+* Behavior fitting a criminal profile
+
+* Unprovoked flight
+
+Unprovoked flight seems as though it would need little explanation. It did require a Supreme Court decision to clarify the intent of the law. `Illinois v. Wardlow (2000)` was one case that determined what constituted unprovoked flight. In this case, the suspect, Wardlow, fled when he witnessed multiple police cars approaching him. Officers pursued him, and when they caught up, searched him and found a concealed weapon.
+
+In this case, the Supreme Court determined that flight in a high crime area did not necessarily provide the reasonable cause for police to search. The decision did confirm that Wardlow’s Fourth Amendment rights had not been violated but that his mere flight from the sight of a police officer did not constitute suspicious behavior.
+
+It is also against the law for law enforcement to use racial profiling in lieu of criminal profiling. Performing random searches on individuals with Arabic features is not legal, even if there has been “reliable hearsay” of a terrorist threat involving Arab nationals.
+
+
+## `Searches with Consent`
+
+
+In the event that someone with the authority to do so gives consent for government officials to search a specific area, evidence located during the search can be deemed admissible even in the absence of a warrant. Issues that might arise under these circumstances include:
+
+* Person giving consent might not have authority.
+
+* Prosecution must be able to prove that the consent was voluntary.
+
+* Officials performing the search must comply with any restrictions placed on the scope of the search by the person granting permission.
+
+* The person granting consent may revoke that consent at any time, without notice.
+
+A common question that arises any time a consent-to-search issue is contested is “Who has the authority to give consent?” The answer to this question varies greatly with the circumstances, and any time there is doubt, an investigator should do one of two things.
+
+The safest option is to obtain a search warrant. This completely sidesteps the consent issue since, with the warrant, no consent is required. The second option is to let your legal counsel make the decision. There have been some court decisions that lend general guidelines in three categories of consent:
+
+* Personal property
+
+* Private sector organizations
+
+* Public sector organizations
+
+Each of these issues has specific questions that will be asked and conditions that must be met to constitute a legal consent to search.
+
+
+## `Personal Property`
+
+When searching a private residence, there are two conditions the court may consider when deciding whether there was legal consent to search the premises or computer systems. `Actual authority` to consent occurs when the target of the search is directly owned and controlled by the person giving the consent, or when an individual has expressly been authorized by the owner to give consent. 
+
+As an example, Joe Citizen is the only resident at 2 Mockingbird Lane, and when the police knock on the door, he says he has nothing to hide and lets them in, giving the officers permission to look around. Additionally, someone with power of attorney to settle an estate would have actual authority to grant permission for a search.
+
+
+The second set of circumstances is more complicated. That is `apparent authority` to consent. Apparent authority occurs when the person giving the consent has the genuine appearance of having the authority. 
+
+This can happen when the person actually believes he or she has the right to give permission, and when the officers conducting the search have no reason to suspect this is not the case. Examples of this concept would be the owner of a house who has an adult offspring still living at home or two adults sharing a residence with common control. Both situations have examples in case law.
+
+
+`Schneckloth v. Bustamonte (1973)` was a Supreme Court case that formalized the principle that a search without warrant was valid in the presence of voluntary consent. `United States v. Matlock (1974)` prompted a more granular definition of the principle. Matlock concerned a case of cohabitation by two adults. 
+
+The defendant was arrested on the front lawn of the house he shared with Gayle Graff (and others). Arresting officers did not ask the suspect which room he occupied, nor did they request his permission to search the premises. The search was accomplished on the permission of Ms. Graff. In this decision the court determined that since statements made by Graff to the police indicated that she and Matlock were married, they had reasonable cause to assume she had the authority to grant permission to search the quarters they jointly shared. 
+
+It has even been decided that a guest in a house has apparent authority to consent to search an area where visitors would normally be received, provided that guest can demonstrate that he or she has been given access to the house in the owner’s absence (People v. Ledesma 2006).
+
+In the event that two cohabitants of a residence have equal authority to grant or refuse permission, the situation gets complicated as well. In the absence of one or more of the cohabitants, those present may grant permission to search. Another offshoot of Matlock was that the court decided that the absent cohabitant did not have the right to revoke permission, stating that “mutual use of the property carries with it the risk that one of the occupants might permit a search of the common areas” (`U.S. v. Matlock 1974`).
+
+However, in the presence of all cohabitants of equal authority, if even one of those residents objects to the search, apparent authority is not likely to be recognized by the courts. `Georgia v. Randolph (2006)` addressed this issue. In doing so, the court itemized several circumstances where permission may be assumed:
+
+* A recognized hierarchy (e.g., an adult caretaker with a noncompetent ward)
+
+* Objection of an absent cohabitant
+
+* Reasonable fear for the safety of someone inside the premises
+
+* The victim of domestic violence while the victim collects his or her belongings
+
+* Reasonable fear that evidence may be destroyed
+
+In general, parents have actual authority to give permission to search rooms occupied by their children. They cannot, however, grant permission to search an area that is under exclusive control of the child. An example of exclusive control would be a girl’s jewelry box that has been locked by the child.
+
+Even in the case of adult-aged children, the parents have actual authority in situations where the child does not pay rent for the room. In the event that the child does pay rent, the relationship shifts from parent/child to landlord/tenant, and as long as the rent is not in arrears, the tenant relationship assumes priority (`People v. Oodham` 2000).
+
+
+## `Private Sector Organizations`
+
+
+Two apparently conflicting principles come into play when considering who has consent to search a computer owned by a corporation or nongovernment nonprofit entity. The first of these is the fact that even though they do not own the space they occupy or the computers they work on, and even though they share this space with other people, workers still can express a reasonable expectation of privacy. 
+
+This issue was addressed as early as 1968 in Mancusi v. DeForte. In this decision Justice Harlan wrote, “It seems clear that if DeForte had occupied a ‘private’ office in the union headquarters, and union records had been seized from a desk or a filing cabinet in that office, he would have had standing” (`Mancusi v. DeForte 1968`).
+
+However, in most circumstances, the employer has a broader authority to consent to the search of any area or computer owned or controlled by the organization. This right becomes virtually indisputable in the presence of a published employee guideline or log-on banner that expressly states that the company reserves the right to monitor activity on their premises. 
+
+United States v. Ziegler affirmed the company’s right to search its own computers in 2006. Judge Diarmuid F. O’Scannlain wrote in his opinion for the Ninth Circuit, “Employer monitoring is largely an assumed practice, and thus we think a disseminated computer-use policy is entirely sufficient to defeat any expectation that an employee might nonetheless harbor” (`United States v. Ziegler 2001`).
+
+For an outsider obtaining permission to search the computers or premises of a private organization, it is essential that the permission be obtained from someone who actually has the right to grant such permission. In some cases, it is clear. Other situations require careful thought. Officers of the organization, such as the president or CEO, a branch manager, or someone with assigned authority over the premises, can be perceived as having `ostensible authority`. This phrase defines the effect that someone in charge has on others, particularly those unfamiliar with the organization. 
+
+An officer informed by such a person that he or she was in charge and could present reasonable evidence thereof would have no reason to believe otherwise. A receptionist would not have ostensible authority—nor would a man in coveralls cleaning the ashtrays. However, a self-assured woman with a nametag sporting the title “Manager” would convey such authority.
+
+
+## `Public Sector Organizations`
+
+Public employees enjoy even less protection against warrantless searches than do private sector employees. There does not need to be any evidence of misdeeds on the part of the person being investigated. The government has the right to enforce a `special needs` search on any employee’s computer at any time. This means that the reason for the search is to fulfill some specific need by the government. All that needs to be demonstrated is that: 
+
+* The search is work related, and not intended to collect evidence for a crime, and
+
+* The search is justifiable in its inception and permissible in its scope.
+
+The guidelines for such a search are laid out in `U.S. v. Simons`, 206 F3d 392 (2000). In this case, a government employee was already suspected of storing pornographic images on a work computer. In the ensuing search, investigators found evidence of child pornography. Since the original search was work related and justifiable, the evidence of criminal activity was admissible in court.
+
+
+## `Subpoenas`
+
+
+A subpoena does not give the bearer any right to search a person or location (except as an inspection). Nor does it allow the bearer to seize any material evidence. It can do one of two things:
+
+* Command a person to appear (either with or without requested physical evidence)
+
+* Command a person or organization to surrender or allow to be examined tangible evidence as defined by the order
+
+The Federal Rules of Civil Procedure outline how subpoenas are issued, served, and executed. In order to be legal, a subpoena must identify the court that issued it. Somewhere on the document it must clearly identify the title of the action requiring the evidence, the court in which the action is being heard, and the action number assigned. The document must clearly state where the person is to appear (if relevant), what evidence must be presented (if relevant), and the time and date that the action is taking place.
+
+To be legal, a subpoena must be served. That means it must be delivered by hand. The person serving the subpoena cannot be a party to the action and must be over the age of 18 years. In the event that the subpoena requires the production of documents or other tangible evidence, then notice must be served allowing time to produce that evidence.
+
+When requesting that a subpoena be served on another party, the requestor must take reasonable steps to assure that there is no undue financial or other burden placed on the person asked to appear or produce. 
+
+If a subpoena is requesting the production of documents, then if the presence of an individual is also required, that must be stated separately. Once presented with a subpoena, the recipient has the right to file an objection and request that the order be quashed.
+
+Only the issuing court may quash a subpoena. There are some situations where the court is required to quash a subpoena and other times when it may be permitted to, should it so desire. It must quash a subpoena if the recipient can demonstrate any of the following:
+
+* Does not allow a reasonable time to comply
+
+* Requires someone who is not a party to the action to travel more than 100 miles
+
+* Requires the disclosure of privileged information
+
+* Subjects the person to undue burden (a judgment of the court)
+
+* The court is permitted (but not required) to quash a subpoena if it
+
+* Requires the person affected to provide trade secrets, confidential information, or other potentially sensitive information
+
+* Requires the person affected to disclose an unretained expert’s opinion or information that does not describe specific occurrences in dispute and results from the expert’s study that was not requested by a party
+
+* Requires someone who is not a party to the action to incur substantial expense to travel to the location
+
+As an alternative to quashing a subpoena, a judge may also propose alternative conditions, based on the respondent’s objections. The judge may take this action if the issuing party does two things:
+
+* Shows that that the testimony or material evidence is critical to the proceedings and cannot otherwise be obtained with undue hardship
+
+* Provides reasonable compensation for the subpoenaed party
+
+Assuming all requirements for a subpoena have been met, and all objections addressed, if the subpoena is continued by the court, failure to comply can result in the subpoenaed party being held in contempt of court.
