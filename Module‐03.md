@@ -1,10 +1,4 @@
-Lily Pouliot
-Letourneau, J
-Digital Forensics FOR-100
-29 January 2024 
-
-
-Chain of Custody
+# Chain of Custody
 
 ### Based on your readings from the textbook, provide answers to the following:
 
