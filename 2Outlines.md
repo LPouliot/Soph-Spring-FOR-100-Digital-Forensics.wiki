@@ -49,7 +49,7 @@
 
 ***
 
-# `Module 4 Outline: ercrime Types`
+# `Module 4 Outline: Cybercrime Types`
 
 ## Week Module Four Outline
 
