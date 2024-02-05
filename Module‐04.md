@@ -26,6 +26,8 @@ If you want to do the lab or use the software later, you can download the GPG4Wi
 
 ### Task #2: Exchange your public key with your partner and send an encrypted message to each other. You need to show proof of the message sent and the message received.
 
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/416724f1-20f9-49e2-b5d9-2829eec0f511)
+
 You first need to send your public key to a partner. Click to highlight your key in Kleopatra, then File and Export at the top right. You can use the class discussion forum or email/google drive to exchange keys and files. 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/6f88e3c2-38d0-49a6-9958-af43e87cc024)
