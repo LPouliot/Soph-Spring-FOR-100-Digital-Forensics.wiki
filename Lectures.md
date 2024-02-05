@@ -1,4 +1,4 @@
-# Lecture-01
+# `Lecture-01`
 
 ## FOR 100 CyberCrime | Types of Cybercrimes and History
 
@@ -12,7 +12,7 @@
 
 ***
 
-# Lecture-02
+# `Lecture-02`
 
 ## US Cyber Laws
 
@@ -26,7 +26,7 @@
 
 ***
 
-# Lecture-03
+# `Lecture-03`
 
 ## Laws of Digital Evidence (Part 2)
 
@@ -40,4 +40,14 @@
 
 ***
 
+# `Lecture-04`
 
+## Introduction to Hacking
+
+### For Drive
+
+[Week 4](https://drive.google.com/drive/folders/1m6CMwzFenlazlZaUSfNdrEIyDApgtnLc)
+
+### PDF
+
+[Week 4 - Introduction to Hacking_v1.2.pptx](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/files/14167616/Week.4.-.Introduction.to.Hacking_v1.2.pptx)
