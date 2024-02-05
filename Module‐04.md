@@ -54,3 +54,10 @@ After selecting sign/encrypt your encrypted file will be in the same location as
 
 ### Please submit screenshots showing your keys and decrypted meme files
 
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/3533934f-367a-438a-961d-0fd07971dc37)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/d75caa96-03b5-4adf-bb62-bef7000b41bb)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/54b8b93f-c237-477e-8b03-ec4a1bc8ea8e)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/b34d7199-b935-4e31-82a5-dff964d58002)
