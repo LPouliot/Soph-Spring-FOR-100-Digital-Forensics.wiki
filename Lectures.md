@@ -2,10 +2,12 @@
 
 ## FOR 100 CyberCrime | Types of Cybercrimes and History
 
-## From Drive
+### From Drive
+
 [Week-1](https://drive.google.com/drive/folders/1opu98te_3sh1gExXOOaKSBQLq_64jYU8)
 
-## PDF
+### PDF
+
 [Module 1 - Types of Cybercrime and History_FA23.pptx](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/files/14012154/Module.1.-.Types.of.Cybercrime.and.History_FA23.pptx)
 
 ***
@@ -14,10 +16,12 @@
 
 ## US Cyber Laws
 
-## From Drive
+### From Drive
+
 [Week 2](https://drive.google.com/drive/folders/1zuhpe4IO_ZDDIEmAAHKuIU-TF6XwKyCy)
 
-## PDF
+### PDF
+
 [Module_2_CyberCrimeLaws-FA22.pptx](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/files/14012103/Module_2_CyberCrimeLaws-FA22.pptx)
 
 ***
@@ -26,11 +30,11 @@
 
 ## Laws of Digital Evidence (Part 2)
 
-## For Drive
+### For Drive
 
 [Week 3](https://drive.google.com/drive/folders/1_aaxnTVUG5_GtjeTA82xrFbwK5spO2H-)
 
-## PDF
+### PDF
 
 [Week 3 - Laws of Digital Evidence (Part 2)FA22.pptx](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/files/14085980/Week.3.-.Laws.of.Digital.Evidence.Part.2.FA22.pptx)
 
