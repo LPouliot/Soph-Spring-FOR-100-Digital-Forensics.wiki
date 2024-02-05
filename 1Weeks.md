@@ -36,7 +36,7 @@
 
 ## Week 4: Cybercrime Types
 
-> [Outline]()
+> [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
 >
 > [Lectures]()
 >
