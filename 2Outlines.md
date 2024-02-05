@@ -48,3 +48,20 @@
 * Quiz Next Week on Reading
 
 ***
+
+# `Module 4 Outline: ercrime Types`
+
+## Week Module Four Outline
+
+* Lecture Material
+* Reading Quiz 
+* In-Class activity: Crypto Hands on
+* Discussions
+
+## Homework
+
+* Reading (Chapter 5, 6.  "Digital Archaeology: The Art and Science of Digital Forensics")
+* Module 4 Homework
+* Quiz Next Week on Readings
+
+***
