@@ -32,8 +32,6 @@ You first need to send your public key to a partner. Click to highlight your key
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/ae16cd32-af7e-4fa0-8310-45b2d4c18356)
 
-![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/49955d78-7c3c-4fe5-99e7-a267455e753f)
-
 ![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/020a4dfc-dfb9-407f-9482-fed6ef5e9a00)
 
 Then you and your partner download and import each others keys. Double clicking the .pub key files from your partner should import the key into Kleopatra. 
