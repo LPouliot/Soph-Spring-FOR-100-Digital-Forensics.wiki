@@ -49,6 +49,8 @@ When encrypting be sure to uncheck encrypt for me and start typing the name of y
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/ae8c9e58-1c97-46ee-87dc-c65f72b18d41)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/14186f80-ad34-463c-b5db-4f7a2e3e2f71)
+
 After selecting sign/encrypt your encrypted file will be in the same location as your original but appended with .gpg at the end. Share your encrypted meme with your partner and they should be able to double-click it to decrypt it if they imported your public key. 
 
 
