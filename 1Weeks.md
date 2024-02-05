@@ -28,7 +28,7 @@
 >
 > [Lectures](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Lecture%E2%80%9003)
 >
-> [Module|Class]()
+> [Module|Class](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Module%E2%80%9003)
 >
 > [Readings](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Reading%E2%80%9003)
 
