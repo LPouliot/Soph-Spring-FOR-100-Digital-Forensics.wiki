@@ -19,5 +19,7 @@ https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets
 [Cyber law, hacktivism, extradition and 'oppressive' response](https://www.youtube.com/watch?v=FDg9keeiWSU)
 
 
+Chapter 4 | Search Warrants and Subpoenas
 
+Digital Archaeology: The Art and Science of Digital Forensics
 
