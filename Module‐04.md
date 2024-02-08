@@ -1,3 +1,17 @@
+# VeraCrypt (Free Disk Encryption)
+
+[Download (Links to an external site.)](https://www.veracrypt.fr/en/Downloads.html)
+
+ 
+
+[Beginner's Guide (Links to an external site.)](https://www.veracrypt.fr/en/Beginner%27s%20Tutorial.html)
+
+ 
+
+[Documentation](https://www.veracrypt.fr/en/Documentation.html)
+
+***
+
 # Crypto Hands-on
 
 ## [Demo Video](https://champlain.instructuremedia.com/embed/ad85ca81-4c40-4613-ad98-f614226bed0e)
