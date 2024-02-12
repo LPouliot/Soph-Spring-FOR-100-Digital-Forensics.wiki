@@ -66,5 +66,7 @@
 
 [Data-Representation-P1.pptx](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/files/14239897/Data-Representation-P1.pptx)
 
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/451fcbf1-dfb8-40c4-a0cb-fe3d0fde561a)
+
 ***
 
