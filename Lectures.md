@@ -51,3 +51,20 @@
 ### PDF
 
 [Week 4 - Introduction to Hacking_v1.2.pptx](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/files/14167616/Week.4.-.Introduction.to.Hacking_v1.2.pptx)
+
+***
+
+# `Lecture-05`
+
+## Data-Representation
+
+### For Drive
+
+[Week 5](https://drive.google.com/drive/folders/1hXCfDHxw3qFzUTvMDGLfT8hHovZ8_WYq)
+
+### PDF
+
+[Data-Representation-P1.pptx](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/files/14239897/Data-Representation-P1.pptx)
+
+***
+
