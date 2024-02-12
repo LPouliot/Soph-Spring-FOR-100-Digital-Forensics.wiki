@@ -65,3 +65,18 @@
 * Quiz Next Week on Readings
 
 ***
+
+# `Module 5 Outline: Data Representation`
+
+## Module 5 Outline
+
+* Lecture Material
+* In-Class activity: Binary2Dec, Binary2Hex, etc
+
+## Homework
+
+* Reading (Chapter 8. "Digital Archaeology: The Art and Science of Digital Forensics")
+* Module 5 Homework
+* Quiz Next Week on Readings
+
+***
