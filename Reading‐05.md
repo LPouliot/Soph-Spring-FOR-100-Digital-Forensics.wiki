@@ -1,4 +1,4 @@
-## Extra Readings
+# Extra Readings
 
 [Conversions Example](https://champlain.instructure.com/courses/2216230/modules/items/104007139)
 
