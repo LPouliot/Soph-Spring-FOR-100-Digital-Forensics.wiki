@@ -45,3 +45,15 @@
 > [Readings](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Reading%E2%80%9004)
 
 ***
+
+## Week 5: Data Representation
+
+> [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
+>
+> [Lectures]()
+>
+> [Module|Class]()
+>
+> [Readings]()
+
+***
