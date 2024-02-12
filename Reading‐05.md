@@ -32,3 +32,5 @@
 
 [Negative Binary Video](https://www.youtube.com/watch?v=lKTsv6iVxV4)
 
+
+# Chapter 8 | 
