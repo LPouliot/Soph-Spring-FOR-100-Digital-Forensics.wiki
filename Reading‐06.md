@@ -24,13 +24,6 @@
 
 ***
 
-# Chapter 8. "Digital Archaeology: The Art and Science of Digital Forensics") Week 6
-
-
-
-
-***
-
 # Chapter 9. "Digital Archaeology: The Art and Science of Digital Forensics") Week 7
 
 
