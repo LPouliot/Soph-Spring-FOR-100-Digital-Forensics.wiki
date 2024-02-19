@@ -80,3 +80,22 @@
 * Quiz Next Week on Readings
 
 ***
+
+# `Module 6 Outline: Files, Documents, and Metadata`
+
+## Module 6 Outline
+
+* Lecture Material
+* Reading Quiz (textbook chapter 8)
+* In-Class activity: file identification, hex editors, file signatures, documents, etc
+* Discussions
+
+
+## Homework
+
+* Reading (Chapter 8. "Digital Archaeology: The Art and Science of Digital Forensics") Week 6
+* Reading (Chapter 9. "Digital Archaeology: The Art and Science of Digital Forensics") Week 7
+* Module 6 Homework
+* Quiz Next Week on Readings
+
+***
