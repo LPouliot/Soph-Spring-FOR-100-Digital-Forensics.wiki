@@ -57,3 +57,15 @@
 > [Readings](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Reading%E2%80%9005)
 
 ***
+
+## Week 6: Files, Documents, and Metadata
+
+> [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
+>
+> [Lectures](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Lectures)
+>
+> [Module|Class]()
+>
+> [Readings](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Reading%E2%80%9005)
+
+***
