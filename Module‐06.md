@@ -4,7 +4,7 @@
 
 # Instructions: (Not using VM for the file)
 
-### Download the file, 7zip, extract the files, select all the files using ctrl and click, use 010 Editor 
+### Download the file > 7zip > extract the files > select all the files using ctrl and click > use 010 Editor 
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/524f8699-8b70-4211-bbff-bb086e6e071c)
 
