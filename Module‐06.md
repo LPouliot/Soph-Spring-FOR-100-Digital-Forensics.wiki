@@ -1,1 +1,17 @@
 # Link to viewportal.champlain.edu website with the [VMware Horizon VMs](https://viewportal.champlain.edu/portal/webclient/#/launchitems)
+
+# [Website used to find file signatures](https://www.garykessler.net/library/file_sigs.html)
+
+# Instructions: (Not using VM for the file)
+
+### Download the file, 7zip, extract the files, select all the files using ctrl and click, use 010 Editor 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/524f8699-8b70-4211-bbff-bb086e6e071c)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/9f145199-f2a3-4d03-8578-07db83f8b994)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/3a34496f-b38a-4d59-975d-6fcda833a713)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/c3d35d8f-5028-43a8-be86-b82ffd0efb9b)
+
+
