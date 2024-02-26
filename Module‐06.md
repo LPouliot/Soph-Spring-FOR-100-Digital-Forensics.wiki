@@ -22,3 +22,10 @@
 ***
 
 # File 2 Quiz: 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/35ecc821-d3c0-4359-9cdd-fe5f41227c03)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/28ccbefb-892f-4255-878b-d10c45518555)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/666de38a-de00-4f2c-886a-3679e01c27a8)
+
