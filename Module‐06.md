@@ -3,10 +3,13 @@
 # [Website used to find file signatures](https://www.garykessler.net/library/file_sigs.html)
 
 # Look for anything readable, look for the header and trailer of the file for clues, EXE files do not have a trailer
+## For specific aspects about specific files, [Look Here]()
 
 # Instructions: (Not using VM for the file)
 
 ### Download the file > 7zip > extract the files > select all the files using ctrl and click > use 010 Editor 
+
+# File 1 Quiz:
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/524f8699-8b70-4211-bbff-bb086e6e071c)
 
@@ -16,4 +19,6 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/c3d35d8f-5028-43a8-be86-b82ffd0efb9b)
 
+***
 
+# File 2 Quiz: 
