@@ -29,3 +29,20 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/666de38a-de00-4f2c-886a-3679e01c27a8)
 
+***
+
+# Fixing files:
+
+### There is a button in the bottom right corner to insert and override 
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/3cf91da2-db4d-4f8b-880d-7040195bea9e)
+
+### Turns orange when things are changed (over override mode)
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/c0c6ef52-01db-44ed-8757-b7e35cf9a8c3)
+
+### Save the file as Save a Copy or Save as > In the output folder
+
+![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/cc774ca1-9a77-468b-87c4-ef53a213b9db)
+
+
