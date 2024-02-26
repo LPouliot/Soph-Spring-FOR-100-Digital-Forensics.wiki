@@ -3,7 +3,7 @@
 # [Website used to find file signatures](https://www.garykessler.net/library/file_sigs.html)
 
 # Look for anything readable, look for the header and trailer of the file for clues, EXE files do not have a trailer
-## For specific aspects about specific files, [Look Here]()
+## For specific aspects about specific files, [Look Here](https://docs.google.com/document/d/1uoDnXA5HbhzvdgFAA2BhoGb9LuvEnm1apATYCQswWj0/edit#heading=h.1jac3r6uzia9)
 
 # Instructions: (Not using VM for the file)
 
