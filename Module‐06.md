@@ -2,7 +2,7 @@
 
 # [Website used to find file signatures](https://www.garykessler.net/library/file_sigs.html)
 
-# Look for anything readable, look for the top and bottom of the file for clues, EXE files do not have a bottom header
+# Look for anything readable, look for the header and trailer of the file for clues, EXE files do not have a trailer
 
 # Instructions: (Not using VM for the file)
 
