@@ -84,4 +84,18 @@
 
 ***
 
+# `Lecture-07`
+
+## Files, Documents, and Metadata
+
+### For Drive
+
+[Week 7](https://drive.google.com/drive/folders/1bxnsXv_qsm_EFFkXIuAR8jBzGzafQq2o)
+
+### PDF
+
+[Module6-Documents-Metadata.pdf](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/files/14333816/Module6-Documents-Metadata.pdf)
+
+***
+
 
