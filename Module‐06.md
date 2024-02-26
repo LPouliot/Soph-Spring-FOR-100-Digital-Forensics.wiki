@@ -2,6 +2,8 @@
 
 # [Website used to find file signatures](https://www.garykessler.net/library/file_sigs.html)
 
+# Look for anything readable, look for top and bottom of file for clues, EXE files do not have a header
+
 # Instructions: (Not using VM for the file)
 
 ### Download the file > 7zip > extract the files > select all the files using ctrl and click > use 010 Editor 
