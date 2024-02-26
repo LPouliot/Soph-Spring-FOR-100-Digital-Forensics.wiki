@@ -70,7 +70,7 @@
 
 ***
 
-## Week 7: Files, Documents, and Metadata
+## Week 7(Same as 6): Files, Documents, and Metadata
 
 > [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
 >
