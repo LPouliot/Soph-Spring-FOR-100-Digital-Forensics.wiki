@@ -45,4 +45,30 @@
 
 ![image](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/assets/113251856/cc774ca1-9a77-468b-87c4-ef53a213b9db)
 
+***
+***
+
+# Types of Meta data:
+## Who put the data there?
+
+Embedded Metadata
+* Stuff only the OS needs, nothing else, created by someone else than the OS
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/87605076-961c-4a06-ae46-3c78d07a347b)
+
+
+System Data
+* file property, placed there by windows or the OS 
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/96291c1a-ace9-481f-8b4a-c52fddaf5575)
+
+
+Substantive metadata
+* A log of data (not that common) 
+* Like a list of changes that happened 
+
+
+
+
+
+
+
 
