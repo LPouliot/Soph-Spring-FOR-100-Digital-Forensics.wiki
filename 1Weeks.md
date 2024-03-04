@@ -81,3 +81,13 @@
 > [Readings](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Reading%E2%80%9006)
 
 ***
+
+## Week 8: Midterm Study and Exam
+
+> [Study Guide]()
+>
+> [Midterm]()
+>
+> [Reflection]()
+
+***
