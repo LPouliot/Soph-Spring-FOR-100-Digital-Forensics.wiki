@@ -84,7 +84,7 @@
 
 ## Week 8: Midterm Study and Exam
 
-> [Study Guide]()
+> [Study Guide](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/wiki/mid%E2%80%90StudyGuide)
 >
 > [Midterm]()
 >
