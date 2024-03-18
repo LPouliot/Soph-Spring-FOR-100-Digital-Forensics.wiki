@@ -123,8 +123,6 @@
 
 ***
 
-***
-
 # `Module 9 Outline: Spring Break`
 
 ***
