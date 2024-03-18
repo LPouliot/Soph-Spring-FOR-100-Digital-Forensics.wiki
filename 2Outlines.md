@@ -118,3 +118,32 @@
 * Quiz Next Week on Readings
 
 ***
+
+# `Module 8 Outline: Midterm`
+
+***
+
+***
+
+# `Module 9 Outline: Spring Break`
+
+***
+
+# `Module 7 Outline: Files, Documents, and Metadata`
+
+## Module 7 Outline
+
+* Lecture Material
+* Reading Quiz (textbook chapter 9)
+* In-Class activity: more hex-editor usage, fixing files, working with documents with hidden data (end of RTF files, Hidden Text, Base64, etc
+* Discussions
+
+## Homework
+
+* Reading (Chapter 10. "Digital Archaeology: The Art and Science of Digital Forensics")
+* Module 7 Homework
+* Quiz Next Week on Readings
+
+***
+
+
