@@ -98,4 +98,27 @@
 
 ***
 
+# `Lecture-08`
+
+## Midterm
+
+***
+
+# `Lecture-09`
+
+## Spring Break
+
+***
+
+# `Lecture-10`
+
+## Stegonagraphy
+
+### For Drive
+
+[Week 10](https://drive.google.com/drive/folders/1BKqjpf0ObP3wUwyPtGHMWVBvkmRjFn62)
+
+### PDF
+
+[Stegonagraphy-AH_JL_24.pdf](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/files/14637442/Stegonagraphy-AH_JL_24.pdf)
 
