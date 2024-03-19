@@ -438,3 +438,14 @@ The investigator can identify each address using a `WHOIS` lookup if valid. www.
 
 Note that none of these queries identified a specific individual. That is rarely possible without help from the ISP or organization hosting the mail server from which the message originated. In a criminal investigation, it might be possible to subpoena the mail server logs and message archives. During civil litigation, this information can be demanded during the discovery process.
 
+## `Chapter Review`
+
+[1](https://learning-oreilly-com.cobalt.champlain.edu/library/view/digital-archaeology-the/9780132853774/app01.html#ch10ans01). Explain the headers that are used in a standard e-mail message and why they are relevant to an investigation. Why is it dangerous to use information you find without some form of collaborative evidence?
+
+[2](https://learning-oreilly-com.cobalt.champlain.edu/library/view/digital-archaeology-the/9780132853774/app01.html#ch10ans02). What information can be extracted from an e-mail header that will allow you to trace a message back to its originating ISP?
+
+[3](https://learning-oreilly-com.cobalt.champlain.edu/library/view/digital-archaeology-the/9780132853774/app01.html#ch10ans03). Explain the concept of information stores. Why is an understanding of how different clients store messaging information critical to the success of an e-mail search?
+
+[4](https://learning-oreilly-com.cobalt.champlain.edu/library/view/digital-archaeology-the/9780132853774/app01.html#ch10ans04). Explain the concepts of precision and recall. How are they used in e-mail analysis, and what is each one’s relevance?
+
+[5](https://learning-oreilly-com.cobalt.champlain.edu/library/view/digital-archaeology-the/9780132853774/app01.html#ch10ans05). What are two network tools of value to the investigator that are freely available on any machine with network access?
