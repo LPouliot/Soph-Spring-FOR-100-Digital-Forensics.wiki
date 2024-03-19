@@ -354,9 +354,9 @@ Boolean operators are used in a refined search in order to limit results. A `Boo
 
 * NEAR: Both words or phrases must be included in the entity, and they must occur in close proximity to one another within the entity.
 
-* + or “”: Search for the phrase exactly as typed (do not put a space between + and first term of search string).
+* `+` or “”: Search for the phrase exactly as typed (do not put a space between + and first term of search string).
 
-* - or NOT: Do not include any entity that contains the following string along with the defined search. For example, typing [car –Ford] (minus the brackets) will bring up every entity within the database that includes the word “Car” but does NOT include “Ford.”
+* `-` or NOT: Do not include any entity that contains the following string along with the defined search. For example, typing [car –Ford] (minus the brackets) will bring up every entity within the database that includes the word “Car” but does NOT include “Ford.”
 
 Most databases automatically assume the AND operator in any given search. They also do not assume any relationship between words in a phrase. Therefore, the search string [Ford Motor Company] with no quotes will bring up every document that contains “Ford,” every document that contains “motor,” and every one that contains “company.” Enclosing the same three words in quotation marks will return only documents that contain the phrase “Ford Motor Company.”
 
