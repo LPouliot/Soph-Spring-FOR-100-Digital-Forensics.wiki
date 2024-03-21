@@ -12,7 +12,7 @@
 
 ### [Cyber Guide](https://cybersecurityguide.org/)
 
-### [Exiftool](https://exiftool.org/)
+### [Exiftool](https://drive.google.com/file/d/1Jfm9oDA_5ERVlm08heWkA9ZhIiu2JuVN/view)
 
 ***
 
