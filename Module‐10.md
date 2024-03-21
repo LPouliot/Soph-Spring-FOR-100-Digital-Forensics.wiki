@@ -62,6 +62,30 @@ Meme located!
 ![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/93a46815-97f2-447b-ba1f-cc601b84e558)
 
 
+***
+
+# Find Hidden Data in Files
+
+## Instructions
+
+There is some data hidden in each file, you are required to find that hidden data. Helpful website for decoding metadata. 
+* [https://www.asciitohex.com/Links to an external site.](https://www.asciitohex.com/)
+
+Note: you will need the following [files](https://champlain.instructure.com/courses/2216230/files/298002975/download?wrap=1)[ Download files](https://champlain.instructure.com/courses/2216230/files/298002975/download?download_frd=1)for this activity. Make sure you extract the file so you will be working with the files named: Test01.rtf, Test02.docx, Test03.docx, and Test04.docx
+
+
+Method 1: 
+* Open file, ctrl A to select all data in fields, hightlight/change color of text. Also show hidden formatting via the paragraph symbol in the middle top of Word.
+
+Method 2: 
+* Open the file in a hex editor such as HxD and search the top and bottom of the file for hidden data.
+
+Method 3: 
+* Unzip compressed files such as docx using 7zip to search for stowaways.
+
+Method 4: 
+* Use exiftool to extract hidden metadata from files and use the ascii to hex site to decode potentially encoded data.
+
 
 
 
