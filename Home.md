@@ -12,6 +12,8 @@
 
 ### [Cyber Guide](https://cybersecurityguide.org/)
 
+### [Exiftool](https://exiftool.org/)
+
 ***
 
 ### [VMware Horizon](https://viewportal.champlain.edu/portal/webclient/#/launchitems)
