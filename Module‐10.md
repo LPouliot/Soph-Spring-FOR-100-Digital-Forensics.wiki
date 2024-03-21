@@ -87,7 +87,20 @@ Method 4:
 * Use exiftool to extract hidden metadata from files and use the ascii to hex site to decode potentially encoded data.
 
 
+***
+
+# Data Hiding Case #1
+
+Task #1: Fix the header and find the correct file extension, in order to get a working file. Write down what you did and why.
+* [FILE SIGNATURES TABLE](https://www.garykessler.net/library/file_sigs.html) 
+
+Task #2: Extract all of the metadata found within the file. Make sure you list all those that could identify the owner of the file.
+* [Exiftool](https://drive.google.com/file/d/1Jfm9oDA_5ERVlm08heWkA9ZhIiu2JuVN/view)
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/a6cb031f-956f-477f-b820-f8d09b0c9741)
 
 
+Task#3: Use the ASCII to Hex website to convert any found data that was found encoded. Make sure you use the table below to list which encoding was used with each data.
+* [Website](https://www.asciitohex.com/)
 
 
