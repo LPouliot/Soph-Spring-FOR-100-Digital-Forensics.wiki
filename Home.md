@@ -14,6 +14,8 @@
 
 ### [Exiftool](https://drive.google.com/file/d/1Jfm9oDA_5ERVlm08heWkA9ZhIiu2JuVN/view)
 
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/16c38355-edff-4640-90a0-1595d05314b8)
+
 ***
 
 ### [VMware Horizon](https://viewportal.champlain.edu/portal/webclient/#/launchitems)
