@@ -54,6 +54,19 @@ You can use any of the following tools for hashing and validating your evidence:
 
 # Chapter 11. "Digital Archaeology: The Art and Science of Digital Forensics")
 
-# `10. `
+# `11. Web Forensics`
 
-## ``
+## `Web Forensics`
+
+Often the focus of an investigation eventually finds its way to what a specific individual has been doing on the Internet. Internal investigations might concentrate on whether violations of company policy have occurred. Civil investigations may search for evidence of information tampering, theft of intellectual property (such as illegal downloads of music or other copyrighted material), or the uploading of corporate information to external sites. Many criminal investigations have turned on the evidence that the suspect performed searches specific to the criminal behavior under investigation. This chapter discusses how such information can be extracted from a suspect computer.
+
+## `Internet Addresses`
+
+In order to access the Internet, an operating system requires an application-level interface between the user and the OS. From a purely technical standpoint, the World Wide Web is merely a very large network. But since it is so large, standard file system managers such as Windows Explorer or the OSX Finder for Macintosh are not up to the task of searching the Web for files. The Web is more complex than a local file system.
+
+Web browsers locate objects on the Web through a **Uniform Resource Locator (URL).** The URL amounts to a user-friendly (sort of, anyway) address to a particular point on the Internet. A typical URL is exemplified in Figure 11.1, which shows the address of a Web page maintained by the author. There are several elements to this address.
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/9e521b88-9c98-4217-9d3a-89c4a5a21c6b)
+
+
+
