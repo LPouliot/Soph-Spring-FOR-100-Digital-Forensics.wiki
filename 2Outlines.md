@@ -144,4 +144,19 @@
 
 ***
 
+# `Module 8 Outline: Obtaining Digital Evidence'
 
+## Module 8 Outline
+
+* Lecture Material
+* Reading Quiz during session #2 (textbook chapter 10)
+* In-Class activity: Acquiring memory, disks, hashing and validating evidence
+* Discussions
+
+## Homework
+
+* For readings, please check the readings page for details.
+* Module 8 Homework
+* Quiz Next Week on Readings
+
+***
