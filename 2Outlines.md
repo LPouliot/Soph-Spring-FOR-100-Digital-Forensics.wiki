@@ -144,7 +144,7 @@
 
 ***
 
-# `Module 8 Outline: Obtaining Digital Evidence'
+# `Module 8 Outline: Obtaining Digital Evidence`
 
 ## Module 8 Outline
 
