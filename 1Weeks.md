@@ -108,7 +108,7 @@
 
 ***
 
-## Week 11: Report Writing
+## Week 11: Obtaining Digital Evidence
 
 > [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
 >
