@@ -1,6 +1,14 @@
 # Research/Reference/Tools for Module 11 Homework
 
+[Acquiring a drive using Magnet's Axiom *Easier Tool*](https://docs.magnetforensics.com/docs/axiom/html/Content/en-us/acquire-computer/acquiring-drive.htm)
+
+[Forensic Images: For Your Viewing Pleasure (Important Read)](https://www.sans.org/white-papers/35447/)
+
 [Encase Basics-1.pptx](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/files/14744777/Encase.Basics-1.pptx)
+
+[Sample-Chain-of-Custody-Form.docx](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/files/14744935/Sample-Chain-of-Custody-Form.docx)
+
+-
 
 ## Sanitize (Clean|Wipe|Securely Delete)
 Use any of the following tools to sanitize your target drive (one used to store evidence):
