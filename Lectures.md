@@ -124,4 +124,16 @@
 
 ***
 
+# `Lecture-11`
 
+## Obtaining Digital Evidence
+
+### For Drive
+
+[Week 11](https://drive.google.com/drive/folders/17ChthByA6gfSGHK85bFdJhVb1whtw7Wv)
+
+### PDF
+
+[Obtaining Digital Evidence Rev 2.pdf](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/files/14744755/Obtaining.Digital.Evidence.Rev.2.pdf)
+
+***
