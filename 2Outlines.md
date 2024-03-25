@@ -127,9 +127,9 @@
 
 ***
 
-# `Module 7 Outline: Files, Documents, and Metadata`
+# `Module 10 Outline: Files, Documents, and Metadata`
 
-## Module 7 Outline
+## Module 10 Outline
 
 * Lecture Material
 * Reading Quiz (textbook chapter 9)
@@ -144,9 +144,9 @@
 
 ***
 
-# `Module 8 Outline: Obtaining Digital Evidence`
+# `Module 11 Outline: Obtaining Digital Evidence`
 
-## Module 8 Outline
+## Module 11 Outline
 
 * Lecture Material
 * Reading Quiz during session #2 (textbook chapter 10)
