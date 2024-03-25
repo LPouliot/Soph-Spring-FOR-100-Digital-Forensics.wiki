@@ -43,3 +43,9 @@ You can use any of the following tools for hashing and validating your evidence:
 [Imaging a Hard Drive with EnCase](https://www.youtube.com/watch?v=q3hh-haBGTo)
 
 ***
+
+# Chapter 11. "Digital Archaeology: The Art and Science of Digital Forensics")
+
+# `10. `
+
+## ``
