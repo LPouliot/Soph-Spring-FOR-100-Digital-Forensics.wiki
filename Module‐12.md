@@ -36,6 +36,29 @@ Lab questions for the system image.
 
 ***
 
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/b57ea13c-0eb4-47ba-962a-b6b5f6047848)
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/01c8382f-a16a-4321-8c7d-91f0d75bf4e5)
+
+Use the download to get Bulk Extractor Viewer
+
+Then look for it in the search bar to pull it out 
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/bb9d5eff-f61c-4064-a39b-278de539d170)
+
+To use: Look for tools then Run Bulk_Extractor 
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/14331954-aa8f-4bd3-addf-9e02c7c1d85c)
+
+One of the left is the viewer
+
+The one on the right is the extractor 
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/e9e5c5b9-44d5-4ea7-bf83-d45fe3d5035b)
+
+
+***
+
 ## Lab Questions:
 
 ### Run Bulk extractor against the provided disk image and answer the following questions:
