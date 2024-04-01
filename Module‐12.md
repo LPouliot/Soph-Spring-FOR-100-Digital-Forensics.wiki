@@ -56,6 +56,29 @@ The one on the right is the extractor
 
 ![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/e9e5c5b9-44d5-4ea7-bf83-d45fe3d5035b)
 
+Select the three dots next to Image file > Change this to All files as it will not find what we are looking for 
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/18c49c65-93ef-44a6-82dd-d4078d4dc87c)
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/26a85522-5201-41c1-a688-0ef7bd1c339d)
+
+Select the three dots next to the Output Feature Directory > Make a new folder called Output in the Bulk_Extractor folder
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/8d4d097f-c968-4ba7-8cd7-e741a4d395aa)
+
+Include wordlist and **Submit Run**
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/333354bf-8b3f-4fd3-82be-0e27d1c53cb4)
+
+It's Done!
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/974ef715-4864-456c-812d-f428464f1cac)
+
+Head back to the Bulk Viewer
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/f8129e88-6ac6-4015-b242-dbd48ab4a3bc)
+
+
 
 ***
 
@@ -63,15 +86,24 @@ The one on the right is the extractor
 
 ### Run Bulk extractor against the provided disk image and answer the following questions:
 
-1) How many phone numbers can you find?
+(1) How many phone numbers can you find?
 
-2) How many times does Bulk Extractor say the email mailbox "@armyspy.com" is used?
+* Test
 
-3) How many credit card numbers does Bulk Extractor pull?
 
-4) How many docx files are there on this disk?
+(2) How many times does Bulk Extractor say the email mailbox "@armyspy.com" is used?
 
-5) Run the following keywords against the drive and list your findings for each keyword.
+
+
+(3) How many credit card numbers does Bulk Extractor pull?
+
+
+
+(4) How many docx files are there on this disk?
+
+
+
+(5) Run the following keywords against the drive and list your findings for each keyword.
 
 -Laurie Ward
 -Amazon
