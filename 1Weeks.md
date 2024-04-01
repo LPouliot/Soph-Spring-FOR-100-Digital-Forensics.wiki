@@ -128,6 +128,6 @@
 >
 > [Module|Class]()
 >
-> [Readings]()
+> [Readings](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/wiki/Reading%E2%80%9012)
 
 ***
