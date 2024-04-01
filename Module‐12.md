@@ -104,8 +104,7 @@ Head back to the Bulk Viewer
 
 
 (5) Run the following keywords against the drive and list your findings for each keyword.
-
--Laurie Ward
--Amazon
--confession
--position
+* Laurie Ward
+* Amazon
+* confession
+* position
