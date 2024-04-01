@@ -137,3 +137,18 @@
 [Obtaining Digital Evidence Rev 2.pdf](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/files/14744755/Obtaining.Digital.Evidence.Rev.2.pdf)
 
 ***
+
+# `Lecture-12`
+
+## Data Recovery
+
+### For Drive
+
+[Week 12](https://drive.google.com/drive/folders/1zXeXh1AZK3_j1WyJviSt3aEMUJKIb7GR)
+
+### PDF
+
+[DataRecovery.pdf](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/files/14824279/DataRecovery.pdf)
+
+***
+
