@@ -160,3 +160,22 @@
 * Quiz Next Week on Readings
 
 ***
+
+# `Module 12 Outline: Data Recovery & Carving`
+
+## Module 12 Outline
+
+* Lecture Material
+* Reading Quiz next week(textbook chapter 11.)
+* In-Class activity: file carving and data recovery tools to recover your data, etc.
+* Discussions
+
+## Homework
+
+* For readings, please check the readings page for details.
+* Module 9 Homework
+* Quiz Next Week on Readings
+
+***
+
+
