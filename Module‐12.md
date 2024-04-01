@@ -16,7 +16,7 @@ Windows 64bit Installer (GUI)
 
 ***
 
-Also download Java if necessary
+Also download Java IF YOU NEED TO
 
 [https://www.java.com/en/download/Links to an external site.](https://www.java.com/en/download/) 
 
