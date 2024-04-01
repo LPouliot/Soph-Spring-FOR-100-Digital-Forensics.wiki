@@ -2,7 +2,7 @@ For this assignment, you will submit a high-level informational paper to the ins
 
 ***
 
-Types of Crime
+# Types of Crime
 
 Cyber-stalking and Cyber-bullying
 -
