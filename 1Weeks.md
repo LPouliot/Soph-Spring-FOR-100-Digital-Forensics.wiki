@@ -132,7 +132,11 @@
 
 ***
 
-## Week 13: Internet artifacts (history, caches, cookies)
+## Week 13: Mini Break! 
+
+***
+
+## Week 14: Internet artifacts (history, caches, cookies)
 
 > [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
 >
@@ -144,7 +148,7 @@
 
 ***
 
-## Week 14: Report Writing
+## Week 15: Report Writing
 
 > [Outline](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/2Outlines)
 >
