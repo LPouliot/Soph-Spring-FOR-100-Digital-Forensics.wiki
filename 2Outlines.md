@@ -178,9 +178,13 @@
 
 ***
 
-# `Module 13 Outline: Internet artifacts (history, caches, cookies)`
+# `Module 13 Outline: Mini-Break`
 
-## Module 13 Outline
+***
+
+# `Module 14 Outline: Internet artifacts (history, caches, cookies)`
+
+## Module 14 Outline
 
 * Lecture Material
 * In-Class activity: analyzing web browsers: Chrome and IE. Also, learn how to use some of the forensic toolkits available: Autopsy, AXIOM, EnCase, FTK, etc.
