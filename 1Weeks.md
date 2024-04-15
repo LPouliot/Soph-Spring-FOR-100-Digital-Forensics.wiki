@@ -126,7 +126,7 @@
 >
 > [Lectures](https://github.com/LPouliot/Sophomore-Spring-FOR-100-01-Digital-Forensics/wiki/Lectures)
 >
-> [Module|Class]()
+> [Module|Class](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/wiki/Module%E2%80%9012)
 >
 > [Readings](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/wiki/Reading%E2%80%9012)
 
