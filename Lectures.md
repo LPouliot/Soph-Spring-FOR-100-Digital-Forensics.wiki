@@ -152,3 +152,20 @@
 
 ***
 
+# `Lecture-13`
+
+## [Mini-Break!]
+
+***
+
+# `Lecture-14`
+
+## Data Recovery
+
+### For Drive
+
+[Week 14](https://drive.google.com/drive/folders/1Erp4bdVNFTygR9DRjutwaRZ5EJ2fKdww)
+
+### PDF
+
+[Internet Artifacts & Email Headers.pdf](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/files/14980897/Internet.Artifacts.Email.Headers.pdf)
