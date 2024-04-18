@@ -115,18 +115,20 @@ What times were those sites visited?
 ![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/7638bc77-6b3d-4a02-af40-715e1c33999e)
 
 Are you able to find any user search queries?
-* The program was able to find me searching up kitten and guinea pig photos. It also noticed that I looked up champlain college to access their website 
+* The program was able to find me searching up kitten and guinea pig photos. It also noticed that I looked up Champlain College to access their website 
 
 ![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/d809faa7-9836-42cb-a2c6-f9af92ce7b85)
 
 Were any files downloaded?
-* 
+* Two files were downloaded, the cat-kitten.jpg and the NVA-City-Guineapig-Grass.webp
 
-
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/542ee7cf-dea7-4827-b820-574874b3ae4e)
 
 Overall how has your experience been with this lab?
+* It wasn't a tough lab to work with! I found it very interesting that this program could search through the entire %appdata% file and find so many web-related, documents, media, searches, and so many other files. I can see that the Magnet AXIOM program is powerful when it's given the right resources, which can be problematic when fallen into the wrong hands. 
 
 Any surprises or insights you want to note?
+* I thought the program was only going to find files and searches that I created today for the lab. Instead, it found so many files and searches saved in the %appdata% folder. I chose a VM that doesn't save anything that is done, but that didn't stop Magnet AXIOM from finding extra files. For example, I did not search through TikTok, Amazon, or Linkedin today but those searches are there. Maybe the programs popped up when other websites were loaded in because of connecting links found inside of the searched websites. 
 
-
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/4409b797-75aa-4b0c-b2cf-c4d9ab2d4c9b)
 
