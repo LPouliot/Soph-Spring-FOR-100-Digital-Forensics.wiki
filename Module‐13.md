@@ -22,6 +22,7 @@ If you get a connection error, close Chrome, relaunch and log in again to reset 
 Open Chrome and browse your favorite safe for work websites. 
 
 10 or so websites should be sufficient. You may download some small files like pdfs and pictures if you like as well. 
+* Looked at a few things on chrome and downloaded two files
 
 ***
 
@@ -34,4 +35,76 @@ Ignore any updates.
 Don’t hit the back button in your web browser or you will have to restart Chrome to reconnect to your virtual machines. 
 
 Create a new case.
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/026222f0-e914-4e02-8ed5-6fea9bf2230d)
+
+Name case under case number, select browse link and choose folder to save WebLab Files.
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/c54e7fb2-9c47-49df-8069-1b9c382ae766)
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/57581113-6cff-47c0-9886-6d414817c8bf)
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/f03e9430-8405-455a-85fd-0e13f9c1afa6)
+
+Select computer under evidence sources
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/7c9008e5-6f1b-44d9-b166-70ddbbce3db0)
+
+Then select Windows
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/c855e26b-fafd-4198-86df-090439f9c0bc)
+
+Then select Load Evidence
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/afe5c83f-2a2b-4e95-8b5a-9e749b44b4b4)
+
+Select Files and Folders
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/939ec269-6134-47cc-950c-d1c29f15d09e)
+
+Scroll down and choose the AppData Folder under your user account. This is where web activity is saved. 
+* Then hit next
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/3faf05d3-a024-4dc4-a237-690096fa98ec)
+
+Select Go to processing details.
+
+Use default options and select go to artifact details. 
+
+Select Analyze Evidence
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/aedebfba-71a3-4be3-9ac8-31d7b1a0405f)
+
+Program should start analyzing supplied evidence files while it opens Axiom Examine, a partner program that automatically loads results from process and allows analysis of case files and processed results. 
+
+***
+
+## Task 3: Analyze captured images for web artifacts
+
+After a few minutes, you can click load new results at the bottom left if it hasn’t loaded some already.
+
+Categorized results should show up in the top right Artifact categories section. If you ever get lost in the GUI, click the home symbol at the top left to get back to the displayed overview page.
+
+Once you process the evidence there should be a section for Web Related. This acts as a link to view web entries.
+
+Entries can now be viewed to analyze web activity. The most valuable entries are highlighted such as cache records, cookies, history, and search terms. 
+
+
+***
+## Task 4: Reflection Questions
+
+What sites were visited in the system image?
+
+What times were those sites visited?
+
+Are you able to find any user search queries?
+
+
+Were any files downloaded?
+
+Overall how has your experience been with this lab?
+
+Any surprises or insights you want to note?
+
+
 
