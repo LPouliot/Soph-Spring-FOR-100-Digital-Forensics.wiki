@@ -82,25 +82,47 @@ Program should start analyzing supplied evidence files while it opens Axiom Exam
 ## Task 3: Analyze captured images for web artifacts
 
 After a few minutes, you can click load new results at the bottom left if it hasn’t loaded some already.
+* Click Load Evidence Once Completed
+
 
 Categorized results should show up in the top right Artifact categories section. If you ever get lost in the GUI, click the home symbol at the top left to get back to the displayed overview page.
 
 Once you process the evidence there should be a section for Web Related. This acts as a link to view web entries.
 
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/b41ce444-4361-4e41-a664-17036cb849bd)\
+
 Entries can now be viewed to analyze web activity. The most valuable entries are highlighted such as cache records, cookies, history, and search terms. 
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/e4a0ea5d-cdb3-4a85-9fe6-57e30a1fa1c2)
 
 
 ***
 ## Task 4: Reflection Questions
 
 What sites were visited in the system image?
+* Some sites the program grabbed were Chrome Web Store, Target, Champlain.edu, TikTok, Amazon, along with some keywords such as kitten photos and guinea pigs
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/e03b0e7d-9cd4-48c1-8777-c3604ce662a4)
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/e572b15d-c7ea-42b2-aab0-a60bd98f6e40)
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/570300eb-51cd-4011-bd6f-d0af4a995aa6)
+
 
 What times were those sites visited?
+* All of these sites were found fairly recently today, but it specifically recorded what exact time those websites were accessed
+
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/7638bc77-6b3d-4a02-af40-715e1c33999e)
 
 Are you able to find any user search queries?
+* The program was able to find me searching up kitten and guinea pig photos. It also noticed that I looked up champlain college to access their website 
 
+![image](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/assets/113251856/d809faa7-9836-42cb-a2c6-f9af92ce7b85)
 
 Were any files downloaded?
+* 
+
+
 
 Overall how has your experience been with this lab?
 
