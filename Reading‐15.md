@@ -14,4 +14,4 @@
 
 ## Tools 
 
-[[How to write an Executive Summary with Examples](https://asana.com/resources/executive-summary-examples)
+[How to write an Executive Summary with Examples](https://asana.com/resources/executive-summary-examples)
