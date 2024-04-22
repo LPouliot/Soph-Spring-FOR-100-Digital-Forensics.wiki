@@ -197,3 +197,16 @@
 * Quiz Next Week on Readings
 
 ***
+
+# `Module 15 Outline: Report Writing`
+
+## Module 15 Outline
+
+* Lecture Material
+* No Reading Quiz
+
+## Homework
+
+* No readings or homework for this module, just review the final project.
+
+***
