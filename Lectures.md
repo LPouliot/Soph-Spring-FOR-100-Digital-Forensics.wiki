@@ -169,3 +169,17 @@
 ### PDF
 
 [Internet Artifacts & Email Headers.pdf](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/files/14980897/Internet.Artifacts.Email.Headers.pdf)
+
+***
+
+# `Lecture-15`
+
+## Data Recovery
+
+### For Drive
+
+[Week 15](https://drive.google.com/drive/folders/11eDpru7oML3MHrODPARm2XQf5xYHg6r4)
+
+### PDF
+
+[Forensic Report Writing.pptx](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/files/15064153/Forensic.Report.Writing.pptx)
