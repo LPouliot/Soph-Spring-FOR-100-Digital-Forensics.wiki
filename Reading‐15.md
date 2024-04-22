@@ -2,14 +2,16 @@
 
 ## Homework Assignments & Readings
 
-[FOR100-01 Web Lecture and Tool overview](https://champlain.instructuremedia.com/lti-app/embed/perspective/Is0rSZvRCP5wKMF8y2xbGA#comments) 
-
-[What is the LAMP stack?](https://www.ibm.com/topics/lamp-stack#:~:text=LAMP%20stands%20for%20Linux%2C%20Apache,Linux%3A%20The%20operating%20system.)
-
-[Internal Investigation - Hints](https://champlain.instructure.com/courses/2216230/pages/internal-investigation-hints?module_item_id=104007411)
+[Summary Digital Forensic Report.docx](https://github.com/LPouliot/Soph-Spring-FOR-100-Digital-Forensics/files/15064239/Summary.Digital.Forensic.Report.docx)
 
 ## Videos to Watch
 
-[Internet Forensics](https://www.youtube.com/watch?v=WpDSQ18xaXY&list=PLtk7jY8aMHSatfi5GkpQwOcKwBvU96jhS)
+[For110-02 Reporting Lecture and Final Project overview](https://champlain.instructuremedia.com/lti-app/embed/perspective/q9I2i37BuH9VCmKwRf2McQ#comments)
 
-## Tools
+[Investigation Report Essentials](https://youtu.be/o_KygWtMk2s)
+
+[Academic Report: Overall Structure](https://youtu.be/1hNC_me9aVM)
+
+## Tools 
+
+[[How to write an Executive Summary with Examples]](https://asana.com/resources/executive-summary-examples)
