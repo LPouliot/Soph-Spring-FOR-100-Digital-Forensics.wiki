@@ -15,3 +15,5 @@
 ## Tools 
 
 [How to write an Executive Summary with Examples](https://asana.com/resources/executive-summary-examples)
+
+[owl.purdue.edu](https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/general_format.html) 
