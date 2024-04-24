@@ -8,7 +8,7 @@ Must include a cover page and table of contents
 
 The following sections must be present: Executive Summary, Analysis Summary, Analysis, Conclusion
 
-Helpful Resource 
+## Helpful Resource 
 * [Real DF Paper as reference](https://online.fliphtml5.com/rllbc/zdmn/#p=3)
 
 ***
